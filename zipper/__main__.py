@@ -217,7 +217,7 @@ def main() -> None:
     except (KeyboardInterrupt, EOFError):
         print("\nキャンセルしました。")
         sys.exit(130)
-    except Exception as e:  # ruff: ignore[blind-except]
+    except Exception as e:  # ruff: ignore[catch-exception-or-base-exception]
         print(f"エラー: {e}")
         sys.exit(1)
 
