@@ -294,7 +294,7 @@ def _validate_files_arg(target: Path, files: Sequence[str]) -> list[tuple[str, P
     return validated_files
 
 
-def create_secure_encrypted_zip(  # ruff: ignore[too-many-arguments, too-many-positional-arguments]
+def create_secure_encrypted_zip(  # ruff: ignore[too-many-parameters, too-many-positional-parameters]
     target: Path,
     password: bytes,
     zip_filename: Path | None = None,
@@ -528,7 +528,7 @@ def _decrypt_entry_to_path(
     output_path.write_bytes(decrypted)
 
 
-def _commit_one_file(  # ruff: ignore[too-many-arguments, too-many-positional-arguments]
+def _commit_one_file(  # ruff: ignore[too-many-parameters, too-many-positional-parameters]
     staging_path: Path,
     final_path: Path,
     extract_dir: Path,
